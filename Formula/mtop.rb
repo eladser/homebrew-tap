@@ -1,28 +1,28 @@
 class Mtop < Formula
   desc "htop for your local AI"
   homepage "https://github.com/eladser/mtop"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/eladser/mtop/releases/download/v1.6.0/mtop_1.6.0_darwin_arm64.zip"
-      sha256 "889c9d9c2a8edf78c6164023577ad84252fc69f365ab90922229d675a5cbd8f1"
+      url "https://github.com/eladser/mtop/releases/download/v1.7.0/mtop_1.7.0_darwin_arm64.zip"
+      sha256 "32c02ed9118e186124d9d15edd8d4b61dad1919ea8045c4eeb51161861cded66"
     end
     on_intel do
-      url "https://github.com/eladser/mtop/releases/download/v1.6.0/mtop_1.6.0_darwin_amd64.zip"
-      sha256 "0f4a231b65a34187520e5f1eca00e109ed56ffe9ed462affdd3d78e620ff45bd"
+      url "https://github.com/eladser/mtop/releases/download/v1.7.0/mtop_1.7.0_darwin_amd64.zip"
+      sha256 "e8e0a6e15eb872afe1149eb8e57ac54ff009ae106fb67f0492f75f1696f42bd0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eladser/mtop/releases/download/v1.6.0/mtop_1.6.0_linux_arm64.zip"
-      sha256 "4b7a3c8fa779fa323c39eeec282209772dcf33d7145e2c1fdf95115efb20c75a"
+      url "https://github.com/eladser/mtop/releases/download/v1.7.0/mtop_1.7.0_linux_arm64.zip"
+      sha256 "f2fe24d760ea491b2997fead2cd1a38d22f62eaa5cade7eab1bd9648fceb709e"
     end
     on_intel do
-      url "https://github.com/eladser/mtop/releases/download/v1.6.0/mtop_1.6.0_linux_amd64.zip"
-      sha256 "f4d5af8520f48413da72a4ace83bf6ef60fa7994d820a095cb5beeff347c35d7"
+      url "https://github.com/eladser/mtop/releases/download/v1.7.0/mtop_1.7.0_linux_amd64.zip"
+      sha256 "715d9dafb5065e28755a34c6e59922a23d4d5e1ddffb98a51277b7b1517d10d3"
     end
   end
 
@@ -31,6 +31,6 @@ class Mtop < Formula
   end
 
   test do
-    assert_match "mtop 1.6.0", shell_output("#{bin}/mtop -version")
+    assert_match "mtop 1.7.0", shell_output("#{bin}/mtop -version")
   end
 end
